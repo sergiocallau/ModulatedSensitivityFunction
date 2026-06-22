@@ -1,0 +1,23 @@
+% Title
+Let the data speak: Catchment as non-autonomous dynamical systems via a modulated storage-discharge function
+
+% Authors and affiliations
+S. Callau Medrano}, 
+University of Stuttgart, Germany
+sergio.callau@iws.uni-stuttgart.de
+S. Oladyshkin, 
+University of Stuttgart, Germany
+sergey.oladyshkin@iws.uni-stuttgart.de
+J. Seidel, 
+University of Stuttgart, Germany
+jochen.seidel@iws.uni-stuttgart.de
+W. Nowak, 
+University of Stuttgart, Germany
+wolfgang.nowak@iws.uni-stuttgart.de
+
+% Keywords
+dynamical systems, sensitivity function, physics-informed model, watershed runoff modeling
+
+%Abstract
+
+Physics-based hydrological models frequently estimate subsurface fluxes and storage behavior in catchments from limited observations. As a result, simulations rely on oversimplified, static descriptors of subsurface processes. To address those limitations, data-driven approaches emerge as an alternative; nevertheless, many of these methods either rely on restrictive assumptions -such as discharge depends solely on storage derived from recession periods (Kirchner, 2009)- or represent the internal states of the catchments without an interpretable characterization of the storage-discharge dynamics (Bayati et. al., 2025). Here, we introduce a data-driven, physics-informed framework for rainfall-runoff modeling that represents the catchments as non-autonomous dynamical systems using a modulated discharge-storage sensitivity function. The approach implements the recession-based sensitivity function proposed by Kirchner (2009), which characterizes the baseline drainage behavior of groundwater dominated catchments. In our formulation, the derived recession-based function serves as a limiting reference constraining a dynamic storage-discharge sensitivity function that is continuously modulated by net atmospheric forcing through a shallow multilayer perceptron. As a result, the storage-discharge relationship varies with different hydro-meteorological conditions and returns to the recession-based formulation when atmospheric forcings are negligible relative to the discharge. Our framework accounts for changes in the dynamical structure of watershed during rising and recessions, and is primarily applicable to catchments where discharge is controlled by their storage-state dynamics. Initial tests show that our approach captures forcing-dependent variations in storage-discharge sensitivity functions and provides additional diagnostic insight into catchment behavior during rising limbs and recessions. Ongoing work evaluates the robustness of different hydro-climatic settings and explores the method's potential to characterize storage-forcing interactions in groundwater-dominated catchments.
